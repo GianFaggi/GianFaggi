@@ -6,7 +6,18 @@ Santa Rosa, La Pampa, Argentina · [LinkedIn](https://www.linkedin.com/in/gian-f
 
 I build and run production software for hotels at **Arion Hospitality Solution**, where I make the technical and architecture decisions across 5+ systems (web, desktop and mobile). That code is private, so this profile shows how I work on my own projects.
 
-## Featured project
+## Featured projects
+
+### Zynis Cal · live at [cal.zynis.com.ar](https://cal.zynis.com.ar)
+
+A personal expense tracker: one-off expenses, monthly services and installment plans, each month tracked as pending or paid, with a 6-month projection of what is already committed. Budgets per category, credit card statements, four currencies (ARS, USD, EUR, BRL), Spanish and English.
+
+- **Stack:** .NET 10 Web API, EF Core, PostgreSQL 17, Docker; React 19, TypeScript, Vite, Tailwind CSS v4. API on Render + Neon, web on Vercel, with its own domain
+- **Auth built in-house:** email verification, password reset, Google sign-in with PKCE, refresh sessions in an HttpOnly cookie, login attempt limiting, bcrypt
+- **Tested:** 400+ xUnit tests, unit and integration against a real Postgres (Testcontainers), with layering rules enforced by architecture tests (NetArchTest); 28 frontend test files (Vitest + Testing Library)
+- **CI:** GitHub Actions runs backend and frontend tests on every pull request, plus a Docker smoke test that boots the production image and waits for its health check
+- **Process:** 100+ merged pull requests since April 2026, 6 architecture decision records, and a spec for every change before it is built (issue → spec → implementation → PR)
+- The code is private; I'm happy to walk through it on request.
 
 ### [MTF by Zynis](https://github.com/GianFaggi/Zynis-MTF) · live at [mtf.zynis.com.ar](https://mtf.zynis.com.ar)
 
@@ -33,8 +44,8 @@ A notepad shaped like a desk: you write cards, leave them wherever you want, and
 | Databases | SQL Server, PostgreSQL, MySQL |
 | Frontend | React, TypeScript, JavaScript, Vite, Tailwind CSS, PWA |
 | Mobile and desktop | .NET MAUI, Xamarin.Forms, Windows Forms |
-| Testing | Vitest, Playwright, unit and integration testing in .NET |
-| DevOps | Docker, Git, GitHub Actions, Azure DevOps, CI/CD |
+| Testing | Vitest, Playwright, xUnit, Testcontainers, unit and integration testing in .NET |
+| DevOps | Docker, Git, GitHub Actions, Azure DevOps, CI/CD, Render, Vercel |
 
 ## Other repos
 

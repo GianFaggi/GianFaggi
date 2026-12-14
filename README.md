@@ -8,7 +8,7 @@ I build and run production software for hotels at **Arion Hospitality Solution**
 
 ## Featured projects
 
-### Zynis Cal · live at [cal.zynis.com.ar](https://cal.zynis.com.ar)
+### Cal By Zynis · live at [cal.zynis.com.ar](https://cal.zynis.com.ar)
 
 A personal expense tracker: one-off expenses, monthly services and installment plans, each month tracked as pending or paid, with a 6-month projection of what is already committed. Budgets per category, credit card statements, four currencies (ARS, USD, EUR, BRL), Spanish and English.
 
@@ -19,7 +19,7 @@ A personal expense tracker: one-off expenses, monthly services and installment p
 - **Process:** 100+ merged pull requests since April 2026, 6 architecture decision records, and a spec for every change before it is built (issue → spec → implementation → PR)
 - The code is private; I'm happy to walk through it on request.
 
-### [MTF by Zynis](https://github.com/GianFaggi/Zynis-MTF) · live at [mtf.zynis.com.ar](https://mtf.zynis.com.ar)
+### [MTF By Zynis](https://github.com/GianFaggi/Zynis-MTF) · live at [mtf.zynis.com.ar](https://mtf.zynis.com.ar)
 
 A notepad shaped like a desk: you write cards, leave them wherever you want, and drop finished ones into a jar that fills up with what you got done. Installable PWA, works offline, Spanish and English.
 

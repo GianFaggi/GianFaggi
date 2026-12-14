@@ -27,7 +27,7 @@ A notepad shaped like a desk: you write cards, leave them wherever you want, and
 - **Tested:** 50+ unit test files (Vitest + Testing Library) and 12 end-to-end suites on phone and desktop (Playwright)
 - **CI:** GitHub Actions runs lint, unit tests, build and e2e on every pull request
 - **Documented decisions:** 9 architecture decision records, plus a spec for every change before it is built (issue → spec → implementation → PR)
-- **Next:** a .NET backend to sync phone and PC
+- **Backend:** .NET 10 API for optional accounts (email and password or Google) and background sync between phone and PC; EF Core + Postgres 17, tested with xUnit + Testcontainers, on Render + Neon
 
 ## What I do at work
 
